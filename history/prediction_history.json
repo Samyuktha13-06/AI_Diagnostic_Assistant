@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "filename": "00a03a9d-f709-4516-8a50-7d39c8329d37.jpg",
+        "upload_time": "10-07-2026 09:53",
+        "prediction": "MildDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 2,
+        "filename": "0a4b9843-640d-428e-a1f0-9faa0708ac5a.jpg",
+        "upload_time": "10-07-2026 11:27",
+        "prediction": "MildDemented",
+        "confidence": 99.94,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 3,
+        "filename": "00126637-9d0c-4261-b79d-b6897ba3f4af.jpg",
+        "upload_time": "10-07-2026 11:33",
+        "prediction": "NonDemented",
+        "confidence": 99.99,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 4,
+        "filename": "0bd0c884-b1f5-4b2d-a6f4-91e8c62c2671.jpg",
+        "upload_time": "10-07-2026 11:43",
+        "prediction": "NonDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 5,
+        "filename": "0003659d-f8db-4ce4-9230-2ba24506df68.jpg",
+        "upload_time": "10-07-2026 11:48",
+        "prediction": "VeryMildDemented",
+        "confidence": 99.97,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 6,
+        "filename": "00adb24c-15f7-4324-a159-f2a05acdb037.jpg",
+        "upload_time": "10-07-2026 11:50",
+        "prediction": "VeryMildDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 7,
+        "filename": "0021fe1e-7a94-40f5-951c-376999c87d98.jpg",
+        "upload_time": "10-07-2026 11:52",
+        "prediction": "ModerateDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 8,
+        "filename": "0ce35616-5403-46a1-8f6c-692be2043b52.jpg",
+        "upload_time": "10-07-2026 11:57",
+        "prediction": "ModerateDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 9,
+        "filename": "0a0473b1-b5ea-4975-a3d6-aa98b44d19ac.jpg",
+        "upload_time": "10-07-2026 12:12",
+        "prediction": "ModerateDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 10,
+        "filename": "accuracy_plot.png",
+        "upload_time": "10-07-2026 18:38",
+        "prediction": "",
+        "confidence": "",
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 11,
+        "filename": "accuracy_plot.png",
+        "upload_time": "10-07-2026 18:43",
+        "prediction": "",
+        "confidence": "",
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 12,
+        "filename": "Screenshot 2026-07-08 175757.png",
+        "upload_time": "10-07-2026 18:48",
+        "prediction": "VeryMildDemented",
+        "confidence": 40.41,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 13,
+        "filename": "Screenshot 2025-11-13 115433.png",
+        "upload_time": "10-07-2026 18:55",
+        "prediction": "",
+        "confidence": "",
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 14,
+        "filename": "1bfce97e-cfca-4005-8eb8-2fbb6307ad81.jpg",
+        "upload_time": "10-07-2026 19:02",
+        "prediction": "ModerateDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 15,
+        "filename": "test_pic.jpg",
+        "upload_time": "11-07-2026 18:08",
+        "prediction": "VeryMildDemented",
+        "confidence": 97.03,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 16,
+        "filename": "tst_image1.jpg",
+        "upload_time": "11-07-2026 19:06",
+        "prediction": "VeryMildDemented",
+        "confidence": 55.58,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 17,
+        "filename": "test_img2.jpg",
+        "upload_time": "11-07-2026 19:15",
+        "prediction": "VeryMildDemented",
+        "confidence": 68.4,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 18,
+        "filename": "test_img3.jpg",
+        "upload_time": "11-07-2026 19:24",
+        "prediction": "MildDemented",
+        "confidence": 96.81,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 19,
+        "filename": "test_img4.jpg",
+        "upload_time": "11-07-2026 19:26",
+        "prediction": "MildDemented",
+        "confidence": 74.2,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 20,
+        "filename": "2a8d760a-88ae-4a11-ace4-b24885bf0add.jpg",
+        "upload_time": "11-07-2026 19:28",
+        "prediction": "NonDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    }
+]
