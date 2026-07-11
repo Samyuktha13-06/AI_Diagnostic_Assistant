@@ -82,7 +82,7 @@ GEMINI_API_KEY = "YOUR_GEMINI_API_KEY_HERE"
 *Alternatively, you can set it as an environment variable (`GEMINI_API_KEY` or `GOOGLE_API_KEY`).*
 
 
-### 5.upload the trained ConvNeXt-Tiny model to the models folder
+### 5. Upload trained ConvNeXt-Tiny model to the models folder
 
 Filename:
 best_convnext_tiny.pth
