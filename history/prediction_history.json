@@ -178,5 +178,32 @@
         "confidence": 100.0,
         "summary": "",
         "report": ""
+    },
+    {
+        "id": 21,
+        "filename": "00e9161d-c4d8-44a0-ba8d-5862c80da9ae.jpg",
+        "upload_time": "18-07-2026 20:06",
+        "prediction": "",
+        "confidence": "",
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 22,
+        "filename": "0a0d37fb-adeb-4e0e-8bc8-624cd70fc6e7.jpg",
+        "upload_time": "18-07-2026 20:09",
+        "prediction": "ModerateDemented",
+        "confidence": 100.0,
+        "summary": "",
+        "report": ""
+    },
+    {
+        "id": 23,
+        "filename": "0020ed3a-2b5f-4e46-9b96-97484c10a88c.jpg",
+        "upload_time": "18-07-2026 20:13",
+        "prediction": "VeryMildDemented",
+        "confidence": 99.99,
+        "summary": "",
+        "report": ""
     }
 ]

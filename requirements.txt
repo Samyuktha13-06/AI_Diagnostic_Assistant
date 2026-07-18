@@ -7,3 +7,4 @@ pandas
 matplotlib
 google-generativeai
 reportlab
+exceptiongroup

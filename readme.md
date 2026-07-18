@@ -4,6 +4,30 @@ An advanced, AI-driven medical diagnostic assistant for Alzheimer's Disease dete
 
 ---
 
+## 📷 Screenshots
+
+### 1. Home Page
+![Home Screen](assets/home.png)
+
+### 2. Sidebar Navigation & Session History
+![Sidebar](assets/sidebar.png)
+
+### 3. MRI Upload & Automated Validation
+![Upload MRI Scan](assets/upload_mri.png)
+
+### 4. Diagnostic Dashboard & Class Probabilities
+![Diagnosis Dashboard](assets/diagnosis_dashboard.png)
+
+### 5. AI Clinical Neurological Summary & Next Steps
+![Clinical Summary Part 1](assets/clinical_summary1.png)
+
+![Clinical Summary Part 2](assets/clinical_summary2.png)
+
+### 6. PDF Clinical Report Generation & Download
+![Report Download](assets/report_download.png)
+
+---
+
 ## Key Features
 
 - **Brain MRI Validation**: Integrated with the Gemini API to analyze and validate uploaded files. The app checks if the uploaded image is actually a human brain MRI scan before performing any diagnostics.
@@ -12,7 +36,7 @@ An advanced, AI-driven medical diagnostic assistant for Alzheimer's Disease dete
   - 🟡 **Very Mild Demented**
   - 🟠 **Mild Demented**
   - 🔴 **Moderate Demented**
-- **AI Clinical Summary**: Generates structured, professional clinical neuorological summaries using the **Gemini 3.1 Flash Lite** model. Summaries contain diagnosis overviews, literature-linked neuroimaging markers (e.g., hippocampal atrophy, cortical thinning), lifestyle/care advice, and recommended next steps.
+- **AI Clinical Summary**: Generates structured, professional clinical neurological summaries using the **Gemini** model. Summaries contain diagnosis overviews, literature-linked neuroimaging markers (e.g., hippocampal atrophy, cortical thinning), lifestyle/care advice, and recommended next steps.
 - **PDF Report Compiler**: Compiles high-quality, professional PDF clinical reports including probability distribution charts, Patient/MRI details, and clinical summaries.
 - **Session History Track**: A built-in history panel tracking recent MRI uploads and diagnostic results.
 
@@ -25,7 +49,14 @@ AI_medical_diagnostic_assistant/
 ├── .streamlit/
 │   ├── config.toml              # Streamlit configuration (Port 8502)
 │   └── secrets.toml             # Streamlit secrets (Gemini API Key)
-├── assets/                      # UI icons and design assets
+├── assets/                      # UI screenshots and visual assets
+│   ├── clinical_summary1.png
+│   ├── clinical_summary2.png
+│   ├── diagnosis_dashboard.png
+│   ├── home.png
+│   ├── report_download.png
+│   ├── sidebar.png
+│   └── upload_mri.png
 ├── history/                     # Contains diagnostic prediction history
 │   └── prediction_history.json
 ├── models/                      # Saved PyTorch model weights
@@ -43,7 +74,7 @@ AI_medical_diagnostic_assistant/
 ├── app1.py                      # Main entrypoint application (Upload UI)
 ├── predict.py                   # PyTorch inference script
 ├── preprocessing.py             # Transforms (Normalize, Resize, Data Augmentation)
-└── requirments.txt              # Project package requirements
+└── requirements.txt             # Project package requirements
 ```
 
 ---
@@ -71,7 +102,7 @@ source venv/bin/activate
 ### 3. Install Dependencies
 Install all required packages:
 ```powershell
-pip install -r requirments.txt
+pip install -r requirements.txt
 ```
 
 ### 4. Configure Gemini API Key
